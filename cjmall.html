@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CUSTOMIZE: Page Title -->
+    <title>CJ MALL | Shopping, Dining &amp; Entertainment</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#080d1a',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-200 selection:text-navy-900">
+
+    <!-- =========================================================
+         1. STICKY NAVIGATION BAR
+         ========================================================= -->
+    <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-slate-800 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                
+                <!-- CJ MALL Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-navy-950 font-extrabold text-lg shadow-md group-hover:scale-105 transition-transform">
+                        CJ
+                    </div>
+                    <div>
+                        <span class="block text-lg sm:text-xl font-extrabold text-white tracking-wider leading-none">CJ MALL</span>
+                        <span class="block text-[11px] font-medium text-amber-400 tracking-widest uppercase mt-1">City's Premier Destination</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Home</a>
+                    <a href="#about" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">About</a>
+                    <a href="#stores" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Stores</a>
+                    <a href="#facilities" class="text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors">Facilities</a>
+                    <a href="#visit-us" class="text-sm font-semibold bg-amber-500 hover:bg-amber-400 text-navy-950 px-5 py-2.5 rounded-xl transition-all shadow-sm">Visit Us</a>
+                </nav>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-slate-300 hover:bg-slate-800 hover:text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-800 space-y-1">
+                <a href="#home" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Home</a>
+                <a href="#about" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">About</a>
+                <a href="#stores" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Stores</a>
+                <a href="#facilities" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Facilities</a>
+                <a href="#visit-us" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-semibold text-amber-400 hover:bg-slate-800">Visit Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         2. HERO SECTION
+         ========================================================= -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-navy-950 via-navy-900 to-slate-900 text-white py-16 sm:py-24 lg:py-28">
+        <!-- Decorative Ambient Glow -->
+        <div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Quick Info Badges -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-8">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-medium text-amber-300">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Open Daily: <span data-mall-timings-short>10 AM – 10 PM</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-medium text-slate-200">
+                    🛍️ 50+ Stores
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs sm:text-sm font-medium text-slate-200">
+                    🅿️ Multi-Level Parking
+                </span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight mb-5">
+                Welcome to <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500">CJ MALL</span>
+            </h1>
+
+            <!-- Tagline -->
+            <p class="text-lg sm:text-2xl font-medium text-slate-200 max-w-3xl mx-auto mb-4">
+                Shopping, Dining &amp; Entertainment — All Under One Roof
+            </p>
+            <p class="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Experience a vibrant destination for top fashion brands, modern electronics, family dining, and weekend fun right in the heart of the city.
+            </p>
+
+            <!-- Action Buttons (Pure Informational Navigation) -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#stores" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold px-8 py-4 rounded-2xl shadow-lg shadow-amber-500/20 transition-all">
+                    Explore Stores
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                    </svg>
+                </a>
+                <a href="#visit-us" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-8 py-4 rounded-2xl transition-all">
+                    📍 Get Directions
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         3. ABOUT & MALL HIGHLIGHTS
+         ========================================================= -->
+    <section id="about" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Left: About Overview -->
+                <div class="lg:col-span-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-600">About CJ Mall</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2 mb-4 leading-tight">
+                        A Modern Lifestyle Hub Built for Every Generation
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+                        CJ Mall brings together the best of retail, culinary delights, and family entertainment in a clean, spacious, and fully air-conditioned environment. Whether you are visiting for festive shopping, a weekend movie, or a relaxed dinner with family, everything you need is right here.
+                    </p>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        With thoughtfully organized floors, wide walkways, and visitor-first amenities, CJ Mall ensures a comfortable and memorable experience every time you step in.
+                    </p>
+                </div>
+
+                <!-- Right: Key Stat Cards -->
+                <div class="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-5">
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 text-center hover:border-amber-400 transition-colors">
+                        <span class="block text-3xl sm:text-4xl font-extrabold text-navy-900">4 Floors</span>
+                        <span class="block text-xs sm:text-sm font-semibold text-amber-600 mt-1">Spacious Retail Levels</span>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 text-center hover:border-amber-400 transition-colors">
+                        <span class="block text-3xl sm:text-4xl font-extrabold text-navy-900">50+</span>
+                        <span class="block text-xs sm:text-sm font-semibold text-amber-600 mt-1">National &amp; Local Brands</span>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 text-center hover:border-amber-400 transition-colors">
+                        <span class="block text-3xl sm:text-4xl font-extrabold text-navy-900">Food Court</span>
+                        <span class="block text-xs sm:text-sm font-semibold text-amber-600 mt-1">Multi-Cuisine Dining</span>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 text-center hover:border-amber-400 transition-colors">
+                        <span class="block text-3xl sm:text-4xl font-extrabold text-navy-900">500+</span>
+                        <span class="block text-xs sm:text-sm font-semibold text-amber-600 mt-1">Dedicated Parking Spots</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         4. INTERACTIVE STORE & FLOOR DIRECTORY
+         ========================================================= -->
+    <section id="stores" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Mall Directory</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Stores &amp; Floor Guide</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Browse our directory by category to easily locate your favorite stores and dining outlets across all floors.
+                </p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div id="category-tabs" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+                <button data-category="All" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-navy-900 text-amber-400 shadow-md">All</button>
+                <button data-category="Fashion" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white border border-slate-200 text-slate-700 hover:border-amber-400">Fashion</button>
+                <button data-category="Electronics" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white border border-slate-200 text-slate-700 hover:border-amber-400">Electronics</button>
+                <button data-category="Food & Dining" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white border border-slate-200 text-slate-700 hover:border-amber-400">Food &amp; Dining</button>
+                <button data-category="Entertainment" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white border border-slate-200 text-slate-700 hover:border-amber-400">Entertainment</button>
+                <button data-category="Supermarket" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white border border-slate-200 text-slate-700 hover:border-amber-400">Supermarket</button>
+            </div>
+
+            <!-- Store Directory Grid (Populated via MALL_CONFIG JS) -->
+            <div id="store-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Store cards rendered dynamically -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================================================
+         5. MALL FACILITIES & AMENITIES
+         ========================================================= -->
+    <section id="facilities" class="py-16 sm:py-20 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Visitor Comfort</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-2">Facilities &amp; Amenities</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-2">Designed for a safe, convenient, and enjoyable visit for families, seniors, and kids alike.</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-6 hover:border-amber-500/50 transition-colors">
+                    <span class="text-3xl block mb-3">❄️</span>
+                    <h3 class="font-bold text-white text-sm sm:text-base">Central AC</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">Climate-controlled comfort across all 4 floors.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-6 hover:border-amber-500/50 transition-colors">
+                    <span class="text-3xl block mb-3">🅿️</span>
+                    <h3 class="font-bold text-white text-sm sm:text-base">Ample Parking</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">Spacious basement parking for 2-wheelers &amp; cars.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-6 hover:border-amber-500/50 transition-colors">
+                    <span class="text-3xl block mb-3">🍽️</span>
+                    <h3 class="font-bold text-white text-sm sm:text-base">Food Court</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">Hygienic multi-cuisine dining &amp; family seating.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-6 hover:border-amber-500/50 transition-colors">
+                    <span class="text-3xl block mb-3">🎠</span>
+                    <h3 class="font-bold text-white text-sm sm:text-base">Kids Play Zone</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">Safe, supervised arcade and fun area for children.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-6 hover:border-amber-500/50 transition-colors">
+                    <span class="text-3xl block mb-3">♿</span>
+                    <h3 class="font-bold text-white text-sm sm:text-base">Wheelchair Access</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">Ramps, elevators, and accessible restrooms.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-6 hover:border-amber-500/50 transition-colors">
+                    <span class="text-3xl block mb-3">🛡️</span>
+                    <h3 class="font-bold text-white text-sm sm:text-base">24/7 CCTV Security</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">Trained security personnel &amp; full surveillance.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-6 hover:border-amber-500/50 transition-colors">
+                    <span class="text-3xl block mb-3">📶</span>
+                    <h3 class="font-bold text-white text-sm sm:text-base">Free Wi-Fi</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">Complimentary high-speed Wi-Fi in common areas.</p>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-6 hover:border-amber-500/50 transition-colors">
+                    <span class="text-3xl block mb-3">🏧</span>
+                    <h3 class="font-bold text-white text-sm sm:text-base">ATM &amp; Help Desk</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-1">On-site ATMs and Ground Floor visitor support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         6. TIMINGS, LOCATION & CONTACT SECTION
+         ========================================================= -->
+    <section id="visit-us" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Plan Your Visit</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Timings, Location &amp; Contact</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                
+                <!-- Left: Details Card -->
+                <div class="lg:col-span-6 bg-slate-50 border border-slate-200/80 rounded-3xl p-6 sm:p-8 flex flex-col justify-between space-y-6">
+                    <div class="space-y-5">
+                        <!-- Opening Hours -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">⏰</div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-base">Opening Hours</h3>
+                                <p id="mall-timings" class="text-slate-600 text-sm mt-1">Monday – Sunday: 10:00 AM – 10:00 PM (Open All Days)</p>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">📍</div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-base">Mall Address</h3>
+                                <p id="mall-address" class="text-slate-600 text-sm mt-1">CJ Mall, Main City Highway, Near Central Circle, Gujarat, India</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">📞</div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-base">Help Desk Phone</h3>
+                                <a id="mall-phone-link" href="tel:+919876543210" class="text-slate-700 hover:text-amber-600 font-medium text-sm mt-1 inline-block">+91 98765 43210</a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">✉️</div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-base">Official Email</h3>
+                                <a id="mall-email-link" href="mailto:info@cjmall.in" class="text-slate-700 hover:text-amber-600 font-medium text-sm mt-1 inline-block">info@cjmall.in</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Styled Location & Map Card -->
+                <div class="lg:col-span-6 bg-gradient-to-br from-navy-900 to-slate-800 rounded-3xl p-6 sm:p-8 text-white flex flex-col justify-between relative overflow-hidden shadow-xl">
+                    <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-amber-500/15 rounded-full blur-2xl pointer-events-none"></div>
+                    
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-semibold mb-4">Easy Landmark Access</span>
+                        <h3 class="text-2xl font-extrabold text-white mb-2">Find CJ MALL on the Map</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            Conveniently located with smooth road connectivity and dedicated entry/exit lanes for hassle-free parking.
+                        </p>
+
+                        <!-- Visual Map Preview Box -->
+                        <div class="rounded-2xl bg-slate-800/90 border border-slate-700 p-6 mb-6 flex items-center justify-center text-center">
+                            <div>
+                                <div class="w-14 h-14 mx-auto rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center text-3xl mb-3">
+                                    📍
+                                </div>
+                                <p class="font-bold text-white text-base">CJ MALL</p>
+                                <p id="map-card-address" class="text-xs text-slate-400 mt-1 max-w-xs mx-auto">Main City Highway, Near Central Circle</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a id="mall-map-link" href="https://www.google.com/maps/search/?api=1&query=CJ+Mall" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold py-3.5 px-6 rounded-xl transition-all shadow-md text-sm">
+                        View on Google Maps
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         7. FOOTER
+         ========================================================= -->
+    <footer class="bg-navy-950 text-slate-400 py-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+            <div class="text-center sm:text-left">
+                <span class="font-extrabold text-white tracking-wider">CJ MALL</span>
+                <p class="text-xs text-slate-500 mt-1">© <span id="current-year"></span> CJ Mall. All rights reserved.</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-medium">
+                <a href="#home" class="hover:text-amber-400 transition-colors">Home</a>
+                <a href="#about" class="hover:text-amber-400 transition-colors">About</a>
+                <a href="#stores" class="hover:text-amber-400 transition-colors">Stores</a>
+                <a href="#facilities" class="hover:text-amber-400 transition-colors">Facilities</a>
+                <a href="#visit-us" class="hover:text-amber-400 transition-colors">Visit Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         JAVASCRIPT: EASY MALL CONFIGURATION & DIRECTORY LOGIC
+         ========================================================= -->
+    <script>
+        /* ========================================================
+           CUSTOMIZE CJ MALL DETAILS HERE (Edit in one place!)
+           ======================================================== */
+        const MALL_CONFIG = {
+            name: "CJ MALL",
+            timingsShort: "10 AM – 10 PM",
+            timingsFull: "Monday – Sunday: 10:00 AM – 10:00 PM (Open All Days)",
+            address: "CJ Mall, Main City Highway, Near Central Circle, Gujarat, India",
+            phone: "+91 98765 43210",
+            email: "info@cjmall.in",
+            googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=CJ+Mall",
+
+            // Pure informational store list (NO prices, NO order buttons)
+            stores: [
+                {
+                    name: "Royal Ethnic Studio",
+                    category: "Fashion",
+                    floor: "Ground Floor",
+                    description: "Traditional festive wear, sarees, and designer ethnic collections."
+                },
+                {
+                    name: "Urban Trendz Apparel",
+                    category: "Fashion",
+                    floor: "1st Floor",
+                    description: "Casual western wear, denim, and everyday fashion for men and women."
+                },
+                {
+                    name: "SmartTech Electronics",
+                    category: "Electronics",
+                    floor: "1st Floor",
+                    description: "Latest smartphones, laptops, home appliances, and tech accessories."
+                },
+                {
+                    name: "FreshMart Hypermarket",
+                    category: "Supermarket",
+                    floor: "Ground Floor",
+                    description: "Daily groceries, fresh produce, household essentials, and personal care."
+                },
+                {
+                    name: "Spice Route Food Court",
+                    category: "Food & Dining",
+                    floor: "2nd Floor",
+                    description: "Multi-cuisine family dining featuring Indian, Chinese, and fast-food counters."
+                },
+                {
+                    name: "Brew & Bake Café",
+                    category: "Food & Dining",
+                    floor: "Ground Floor",
+                    description: "Artisanal coffee, fresh pastries, and a cozy hangout lounge."
+                },
+                {
+                    name: "CJ Cineplex",
+                    category: "Entertainment",
+                    floor: "3rd Floor",
+                    description: "Modern multiplex screens with comfortable seating and Dolby sound."
+                },
+                {
+                    name: "FunZone Arcade",
+                    category: "Entertainment",
+                    floor: "3rd Floor",
+                    description: "Indoor gaming arena, VR rides, and a safe play zone for kids."
+                },
+                {
+                    name: "SoundWave Gadgets",
+                    category: "Electronics",
+                    floor: "2nd Floor",
+                    description: "Audio gear, smartwatches, headphones, and mobile accessories."
+                }
+            ]
+        };
+
+        // Render Store Directory Cards
+        function renderStores(selectedCategory = "All") {
+            const grid = document.getElementById("store-grid");
+            if (!grid) return;
+
+            const filtered = selectedCategory === "All"
+                ? MALL_CONFIG.stores
+                : MALL_CONFIG.stores.filter(store => store.category === selectedCategory);
+
+            grid.innerHTML = filtered.map(store => `
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-amber-400/70 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">${store.category}</span>
+                            <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-navy-900 text-amber-400 text-xs font-semibold">
+                                ${store.floor}
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-navy-900 mb-2">${store.name}</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">${store.description}</p>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        // Populate Dynamic Mall Info & Wire Up Interactivity
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. Set current year in footer
+            const yearEl = document.getElementById("current-year");
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // 2. Apply MALL_CONFIG details to the page
+            document.querySelectorAll("[data-mall-timings-short]").forEach(el => {
+                el.textContent = MALL_CONFIG.timingsShort;
+            });
+            const timingsEl = document.getElementById("mall-timings");
+            if (timingsEl) timingsEl.textContent = MALL_CONFIG.timingsFull;
+
+            const addressEl = document.getElementById("mall-address");
+            if (addressEl) addressEl.textContent = MALL_CONFIG.address;
+
+            const mapCardAddressEl = document.getElementById("map-card-address");
+            if (mapCardAddressEl) mapCardAddressEl.textContent = MALL_CONFIG.address;
+
+            const phoneLink = document.getElementById("mall-phone-link");
+            if (phoneLink) {
+                phoneLink.textContent = MALL_CONFIG.phone;
+                phoneLink.href = `tel:${MALL_CONFIG.phone.replace(/\s+/g, '')}`;
+            }
+
+            const emailLink = document.getElementById("mall-email-link");
+            if (emailLink) {
+                emailLink.textContent = MALL_CONFIG.email;
+                emailLink.href = `mailto:${MALL_CONFIG.email}`;
+            }
+
+            const mapLink = document.getElementById("mall-map-link");
+            if (mapLink) mapLink.href = MALL_CONFIG.googleMapsUrl;
+
+            // 3. Initial render of all stores
+            renderStores("All");
+
+            // 4. Category filter button logic
+            const filterButtons = document.querySelectorAll(".cat-btn");
+            filterButtons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    filterButtons.forEach(b => {
+                        b.classList.remove("bg-navy-900", "text-amber-400", "shadow-md");
+                        b.classList.add("bg-white", "border", "border-slate-200", "text-slate-700");
+                    });
+                    btn.classList.remove("bg-white", "border", "border-slate-200", "text-slate-700");
+                    btn.classList.add("bg-navy-900", "text-amber-400", "shadow-md");
+
+                    renderStores(btn.dataset.category);
+                });
+            });
+
+            // 5. Mobile menu toggle
+            const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener("click", () => {
+                    mobileMenu.classList.toggle("hidden");
+                });
+                document.querySelectorAll(".mobile-link").forEach(link => {
+                    link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+                });
+            }
+        });
+    </script>
+</body>
+</html>
